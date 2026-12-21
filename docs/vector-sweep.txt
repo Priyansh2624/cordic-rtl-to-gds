@@ -1,1 +1,0 @@
-65536 vectors, max error vs rounded reference: magnitude 1, phase 1 degrees
