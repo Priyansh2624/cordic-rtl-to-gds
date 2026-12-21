@@ -1,0 +1,15 @@
+     0.00ns INFO     cocotb.regression                  running test.rotation (1/3)
+768175.00ns INFO     cocotb.tb                          512 angle codes, maximum error 1 counts
+768175.00ns INFO     cocotb.regression                  test.rotation passed
+768175.00ns INFO     cocotb.regression                  running test.vectoring (2/3)
+889850.00ns INFO     cocotb.regression                  test.vectoring passed
+889850.00ns INFO     cocotb.regression                  running test.handshake (3/3)
+895600.00ns INFO     cocotb.regression                  test.handshake passed
+895600.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test.rotation                  PASS      768175.00           0.90     852544.67  **
+                                                        ** test.vectoring                 PASS      121675.00           0.09    1396585.27  **
+                                                        ** test.handshake                 PASS        5750.00           0.01     544801.90  **
+                                                        **************************************************************************************
+                                                        ** TESTS=3 PASS=3 FAIL=0 SKIP=0             895600.00           1.00     893513.02  **
